@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Session {
+  id          String    @id @default(cuid())
+  sessionId   String    @unique
+  name        String
+  status      String    // 'connected', 'disconnected', 'connecting'
+  qrCode      String?
+  connectedAt DateTime?
+  lastSeen    DateTime  @default(now())
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  messages Message[]
+  contacts Contact[]
+}
+
+model Message {
+  id          String   @id @default(cuid())
+  sessionId   String
+  messageId   String   @unique
+  fromNumber  String
+  toNumber    String
+  body        String
+  type        String   // 'text', 'image', 'document', etc.
+  isFromMe    Boolean
+  timestamp   DateTime @default(now())
+  createdAt   DateTime @default(now())
+
+  session Session @relation(fields: [sessionId], references: [sessionId], onDelete: Cascade)
+
+  @@index([sessionId])
+  @@index([fromNumber])
+  @@index([toNumber])
+}
+
+model Contact {
+  id         String   @id @default(cuid())
+  sessionId  String
+  number     String
+  name       String?
+  profilePic String?
+  isGroup    Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  session Session @relation(fields: [sessionId], references: [sessionId], onDelete: Cascade)
+
+  @@unique([sessionId, number])
+  @@index([sessionId])
+}
