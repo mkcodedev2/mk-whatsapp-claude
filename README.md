@@ -1,6 +1,11 @@
-# WhatsApp Automation 2025
+# 🚀 WhatsApp Automation 2025
 
-Sistema completo de automação para WhatsApp usando Next.js 14 e whatsapp-web.js.
+Sistema moderno de automação para WhatsApp Web desenvolvido com as tecnologias mais recentes de 2025.
+
+![Next.js](https://img.shields.io/badge/Next.js-14.2.0-black?style=for-the-badge&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-Web.js-green?style=for-the-badge&logo=whatsapp)
+![Socket.io](https://img.shields.io/badge/Socket.io-4.8.0-black?style=for-the-badge&logo=socket.io)
 
 ## Recursos
 
@@ -35,11 +40,18 @@ npm run dev
 
 ## Tecnologias
 
-- **Frontend**: Next.js 14.2.0, React 18.3.0
-- **WhatsApp**: whatsapp-web.js 1.23.0
-- **Tempo Real**: Socket.io 4.8.0
-- **Banco de Dados**: SQLite + Prisma ORM
-- **Estilização**: Tailwind CSS 3.4.0
+### Frontend
+- **Next.js 14.2.0** - Framework React com App Router
+- **React 18.3.0** - Biblioteca de componentes
+- **TypeScript** - Tipagem estática
+- **Tailwind CSS 3.4.0** - Estilização moderna
+
+### Backend
+- **whatsapp-web.js 1.34.1** - Cliente WhatsApp Web (versão estável 2025)
+- **Socket.io 4.8.0** - WebSocket para real-time
+- **Prisma ORM** - Gerenciamento de banco de dados
+- **SQLite** - Banco de dados local
+- **Puppeteer** - Automação do navegador
 
 ## Estrutura do Projeto
 
@@ -72,6 +84,24 @@ NEXTAUTH_URL=http://localhost:3333
 PORT=3333
 ```
 
-## Licença
+## 🤝 Contribuindo
 
-MIT
+Contribuições são bem-vindas! Sinta-se à vontade para:
+
+1. Fork o projeto
+2. Criar uma branch (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abrir um Pull Request
+
+## 📄 Licença
+
+Este projeto está sob licença MIT.
+
+## 👨‍💻 Autor
+
+**MK Code Dev** - [@mkcodedev2](https://github.com/mkcodedev2)
+
+---
+
+Feito com ❤️ usando Next.js e WhatsApp Web JS
